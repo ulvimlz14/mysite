@@ -3,9 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="About Ulvi Mollazada, an ADA University Information Technology student interested in hardware, robotics, and software.">
+    <meta name="description" content="Ulvi Mollazada's hands-on work in hardware, robotics, and web development.">
     <title>About — Ulvi Mollazada</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <div class="site-shell">
@@ -21,82 +22,137 @@
 
       <main class="page-content about-content">
         <section class="about-heading" aria-labelledby="about-title">
-          <p class="eyebrow">A bit about me</p>
-          <h1 id="about-title">About</h1>
-          <p class="intro">I’m Ulvi Mollazada, an ADA University student studying Information Technology. I’m interested in how software connects with physical hardware, and I like learning by building and testing things myself.</p>
+          <p class="eyebrow">About / profile</p>
+          <h1 id="about-title">Build, test, learn.</h1>
         </section>
 
-        <div class="about-grid">
-          <section class="about-card about-background" aria-labelledby="background-title">
-            <span class="about-card-icon" aria-hidden="true">01</span>
-            <p class="eyebrow">Background</p>
-            <h2 id="background-title">Learning by making</h2>
-            <p>My favorite projects make an idea tangible: a circuit that demonstrates a logic gate, or a robot that responds to its surroundings. I enjoy working through the details, testing what works, and improving it as I go.</p>
-          </section>
+        <section class="engineer-card" aria-label="Engineer profile">
+          <div class="engineer-avatar" aria-hidden="true">UM</div>
+          <div class="engineer-info">
+            <p class="eyebrow">Engineer profile <span class="profile-level">Level 01</span></p>
+            <h2>Ulvi Mollazada</h2>
+            <p class="engineer-role">Information Technology student · ADA University</p>
+            <p class="engineer-intro">I’ve built transistor-based logic circuits, a line-following EV3 robot, and a community coding event. I like seeing how a small piece of code or a simple component can make a larger system work.</p>
+            <ul class="focus-tags" aria-label="Current focus">
+              <li>Focus: Hardware</li>
+              <li>Robotics</li>
+              <li>Web</li>
+            </ul>
+          </div>
+          <div class="profile-status"><span aria-hidden="true"></span> Learning by building</div>
+        </section>
 
-          <section class="about-card about-skills" aria-labelledby="skills-title">
-            <span class="about-card-icon" aria-hidden="true">02</span>
-            <p class="eyebrow">Qualifications &amp; skills</p>
-            <h2 id="skills-title">What I work with</h2>
-            <div class="about-skill-group">
-              <h3>Hardware &amp; Electronics</h3>
-              <ul class="about-tags">
-                <li>Breadboard prototyping</li>
-                <li>PN2222 transistors</li>
-                <li>Digital logic gates</li>
-                <li>LED circuits</li>
-              </ul>
+        <section class="about-section skill-tree-section" aria-labelledby="skill-tree-title">
+          <div class="about-section-heading">
+            <div>
+              <p class="eyebrow">Qualifications · skill tree</p>
+              <h2 id="skill-tree-title">Choose a skill to explore</h2>
             </div>
-            <div class="about-skill-group">
-              <h3>Robotics &amp; Programming</h3>
-              <ul class="about-tags">
-                <li>LEGO Mindstorms EV3</li>
-                <li>Microsoft MakeCode</li>
-                <li>JavaScript</li>
-                <li>Python &amp; C++ basics</li>
-              </ul>
-            </div>
-            <div class="about-skill-group">
-              <h3>Web &amp; Tools</h3>
-              <ul class="about-tags">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Git</li>
-                <li>GitHub</li>
-              </ul>
-            </div>
-          </section>
+            <span class="section-index">01 / 02</span>
+          </div>
 
-          <section class="about-card about-experience" aria-labelledby="experience-title">
-            <div class="about-experience-heading">
-              <div>
-                <p class="eyebrow">Projects, practice, and people</p>
-                <h2 id="experience-title">Conducted activities &amp; experience</h2>
+          <div class="skill-explorer">
+            <div class="skill-selector">
+              <div class="skill-categories" aria-label="Skill categories">
+                <button class="skill-category is-active" type="button" data-category-filter="hardware" aria-pressed="true">Hardware &amp; Electronics</button>
+                <button class="skill-category" type="button" data-category-filter="robotics" aria-pressed="false">Robotics &amp; Code</button>
+                <button class="skill-category" type="button" data-category-filter="web" aria-pressed="false">Web &amp; Dev Tools</button>
               </div>
-              <a class="about-project-link" href="projects.html">See all projects <span aria-hidden="true">→</span></a>
+              <div class="skill-nodes" aria-label="Skills">
+                <button class="skill-node is-selected" type="button" data-category="hardware" data-skill="breadboard" data-title="Breadboard prototyping" data-detail="Built and tested physical logic circuits on a solderless breadboard using PN2222 transistors, resistors, and LEDs." data-xp="120" aria-pressed="true">Breadboard prototyping</button>
+                <button class="skill-node" type="button" data-category="hardware" data-skill="logic" data-title="Digital logic gates" data-detail="Constructed NOT, AND, and OR gates from scratch and tested how transistor switching represents digital logic." data-xp="120" aria-pressed="false">Logic gates</button>
+                <button class="skill-node" type="button" data-category="hardware" data-skill="transistors" data-title="PN2222 transistors" data-detail="Used PN2222 NPN transistors as switches in breadboard logic circuits with resistors and LEDs." data-xp="100" aria-pressed="false">PN2222 transistors</button>
+                <button class="skill-node" type="button" data-category="robotics" data-skill="ev3" data-title="LEGO Mindstorms EV3" data-detail="Programmed and tested an autonomous EV3 prototype that follows a line using sensors and motors." data-xp="140" aria-pressed="false" hidden>LEGO EV3</button>
+                <button class="skill-node" type="button" data-category="robotics" data-skill="makecode" data-title="Microsoft MakeCode" data-detail="Used Microsoft MakeCode for the LEGO EV3 line-following robot and for hands-on community coding activities." data-xp="120" aria-pressed="false" hidden>Microsoft MakeCode</button>
+                <button class="skill-node" type="button" data-category="robotics" data-skill="javascript" data-title="JavaScript" data-detail="Developed the LEGO EV3 line-following project with Microsoft MakeCode and JavaScript." data-xp="100" aria-pressed="false" hidden>JavaScript</button>
+                <button class="skill-node" type="button" data-category="robotics" data-skill="python-cpp" data-title="Python &amp; C++ basics" data-detail="Building foundational familiarity with Python and C++ alongside hands-on work in robotics and electronics." data-xp="60" aria-pressed="false" hidden>Python &amp; C++ basics</button>
+                <button class="skill-node" type="button" data-category="web" data-skill="html" data-title="HTML" data-detail="Structured this portfolio and its project, About, and contact pages with semantic HTML." data-xp="90" aria-pressed="false" hidden>HTML</button>
+                <button class="skill-node" type="button" data-category="web" data-skill="css" data-title="CSS" data-detail="Styled this responsive portfolio with shared layouts, component styles, and mobile breakpoints." data-xp="90" aria-pressed="false" hidden>CSS</button>
+                <button class="skill-node" type="button" data-category="web" data-skill="javascript-web" data-title="JavaScript" data-detail="Added this page’s interactive skill selector using vanilla JavaScript." data-xp="60" aria-pressed="false" hidden>JavaScript</button>
+                <button class="skill-node" type="button" data-category="web" data-skill="git" data-title="Git &amp; GitHub" data-detail="Use Git to track changes to this portfolio and GitHub as its project home." data-xp="70" aria-pressed="false" hidden>Git &amp; GitHub</button>
+              </div>
             </div>
-            <ol class="about-experience-list">
-              <li class="about-experience-item">
-                <span class="experience-marker" aria-hidden="true"></span>
-                <div class="experience-meta">Community learning <span>· 2026</span></div>
-                <h3>Led an Hour of Code session</h3>
-                <p>I introduced students to programming and basic algorithmic thinking through hands-on activities in Microsoft MakeCode.</p>
-              </li>
-              <li class="about-experience-item">
-                <span class="experience-marker" aria-hidden="true"></span>
-                <div class="experience-meta">Hardware &amp; electronics <span>· 2026</span></div>
-                <h3>Built logic circuits from scratch</h3>
-                <p>I assembled and tested NOT, AND, and OR gates on a breadboard with PN2222 transistors, resistors, and LEDs.</p>
-              </li>
-              <li class="about-experience-item">
-                <span class="experience-marker" aria-hidden="true"></span>
-                <div class="experience-meta">Robotics <span>· 2026</span></div>
-                <h3>Programmed an autonomous LEGO EV3 robot</h3>
-                <p>I used MakeCode and JavaScript to test a robot that follows a line using its sensors and motors.</p>
-              </li>
-            </ol>
-          </section>
-        </div>
+
+            <aside class="skill-detail" aria-live="polite" aria-atomic="true">
+              <p class="detail-kicker">Selected skill <span aria-hidden="true">↗</span></p>
+              <h3 id="skill-detail-title">Breadboard prototyping</h3>
+              <p id="skill-detail-copy">Built and tested physical logic circuits on a solderless breadboard using PN2222 transistors, resistors, and LEDs.</p>
+              <span class="skill-xp" id="skill-detail-xp">+120 XP earned</span>
+            </aside>
+          </div>
+        </section>
+
+        <section class="about-section quest-section" aria-labelledby="quest-title">
+          <div class="about-section-heading">
+            <div>
+              <p class="eyebrow">Conducted activities · experience</p>
+              <h2 id="quest-title">Quest log</h2>
+            </div>
+            <span class="section-index">03 completed</span>
+          </div>
+
+          <div class="quest-list">
+            <details class="quest-card" open>
+              <summary class="quest-summary">
+                <span class="quest-number">01</span>
+                <span class="quest-title-wrap">
+                  <span class="quest-title">Hour of Code community event</span>
+                  <span class="quest-subtitle">Community learning · 2026</span>
+                </span>
+                <span class="quest-status">Completed</span>
+                <span class="quest-chevron" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="quest-content">
+                <p>I developed and conducted an interactive Hour of Code / Hour of AI event using Microsoft MakeCode. Participants explored basic algorithmic thinking through hands-on activities and received completion certificates.</p>
+                <div class="quest-footer">
+                  <div class="quest-tags"><span>Microsoft MakeCode</span><span>Teaching</span><span>Algorithms</span></div>
+                  <span class="quest-xp">+150 XP</span>
+                </div>
+                <div class="quest-progress" role="progressbar" aria-label="Hour of Code quest completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div>
+              </div>
+            </details>
+
+            <details class="quest-card">
+              <summary class="quest-summary">
+                <span class="quest-number">02</span>
+                <span class="quest-title-wrap">
+                  <span class="quest-title">Digital logic hardware lab</span>
+                  <span class="quest-subtitle">Hardware &amp; electronics · 2026</span>
+                </span>
+                <span class="quest-status">Completed</span>
+                <span class="quest-chevron" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="quest-content">
+                <p>Constructed and tested NOT, AND, and OR gates from scratch on a solderless breadboard. Used PN2222 transistors, resistors, and LEDs to demonstrate transistor switching.</p>
+                <div class="quest-footer">
+                  <div class="quest-tags"><span>Digital logic</span><span>PN2222</span><span>Electronics</span></div>
+                  <span class="quest-xp">+150 XP</span>
+                </div>
+                <div class="quest-progress" role="progressbar" aria-label="Digital logic quest completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div>
+              </div>
+            </details>
+
+            <details class="quest-card">
+              <summary class="quest-summary">
+                <span class="quest-number">03</span>
+                <span class="quest-title-wrap">
+                  <span class="quest-title">LEGO EV3 line-following robot</span>
+                  <span class="quest-subtitle">Robotics &amp; programming · 2026</span>
+                </span>
+                <span class="quest-status">Completed</span>
+                <span class="quest-chevron" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="quest-content">
+                <p>Programmed and tested an autonomous LEGO Mindstorms EV3 prototype to follow a line using sensors and motors. Built with Microsoft MakeCode and JavaScript.</p>
+                <div class="quest-footer">
+                  <div class="quest-tags"><span>LEGO EV3</span><span>MakeCode</span><span>JavaScript</span></div>
+                  <span class="quest-xp">+150 XP</span>
+                </div>
+                <div class="quest-progress" role="progressbar" aria-label="LEGO EV3 quest completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div>
+              </div>
+            </details>
+          </div>
+        </section>
       </main>
 
       <footer class="site-footer site-footer-minimal">
